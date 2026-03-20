@@ -1,0 +1,10 @@
+{
+  "name": "tech-content-producer",
+  "version": "1.0.0",
+  "description": "技术内容生产辅助系统：从主题自动生成脚本文案与PPT幻灯片素材，并归档至飞书多维表格。",
+  "author": {
+    "name": "openclaw"
+  },
+  "commands": "./commands",
+  "agents": "./agents"
+}
